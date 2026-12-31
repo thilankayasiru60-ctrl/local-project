@@ -3,6 +3,6 @@ void setup() {
 }
 
 void loop() {
-  Serial.println("hello");
+  Serial.println("hello000000000000000");
   delay(20000);  // 20 seconds
 }
