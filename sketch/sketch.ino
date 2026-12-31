@@ -1,6 +1,8 @@
 void setup() {
-  // local_project
+  Serial.begin(115200);
 }
 
 void loop() {
+  Serial.println("hello");
+  delay(20000);  // 20 seconds
 }
